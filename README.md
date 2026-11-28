@@ -36,3 +36,11 @@ write identical bytes.
 
 Score ~706,000 / 1,000,000 (house baseline fixed-paeth 1.0.0: 420,399), wall
 ~12 s of the 60 s budget. Per instance ~675-743 points vs the scale's 667.
+
+---
+
+## Hire / Custom Build
+
+Available for fixed-price sprints on [Contra](https://contra.com/thejabrics_vsctixn6):
+- [Python Automation Sprint — $120 fixed, 5 days](https://contra.com/s/RlbvPWEN-python-automation-sprint)
+- [Solana DEX Data Bot — $250 fixed, 7 days](https://contra.com/s/33Xvb7AZ-solana-dex-data-bot)
